@@ -1,16 +1,29 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**hc8320042-lgtm/hc8320042-lgtm** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# 👋 Hi, I'm hc8320042-lgtm
 
-Here are some ideas to get you started:
+<img src="https://img.shields.io/github/followers/hc8320042-lgtm?style=social" alt="GitHub followers">
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+</div>
+
+## About me
+
+- 🌱 正在学习和折腾各种新工具
+- 💻 喜欢开源项目和自动化
+- ⚡ 简洁干净就好
+
+## GitHub stats
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/hc8320042-lgtm/hc8320042-lgtm/output/stats.svg" width="49%" alt="GitHub stats">
+<img src="https://raw.githubusercontent.com/hc8320042-lgtm/hc8320042-lgtm/output/top-langs.svg" width="49%" alt="Top languages">
+
+</div>
+
+## Contributions
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hc8320042-lgtm/hc8320042-lgtm/output/snake-dark.svg">
+  <img alt="贪吃蛇吃贡献格子" src="https://raw.githubusercontent.com/hc8320042-lgtm/hc8320042-lgtm/output/snake.svg">
+</picture>
